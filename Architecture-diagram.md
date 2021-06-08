@@ -4,4 +4,4 @@
 
 ## Django Architecture
 
-<a href="https://ibb.co/qkrsJcJ"><img src="https://i.ibb.co/wMzWcPc/Proyecto-Base-Arquitectura-Django.png" alt="Proyecto-Base-Arquitectura-Django" border="0"></a>
+<a href="https://ibb.co/FD8Fr2v"><img src="https://i.ibb.co/LZ93Fmw/Proyecto-Base-Arquitectura-Django.png" alt="Proyecto-Base-Arquitectura-Django" border="0"></a>
