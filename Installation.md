@@ -60,6 +60,8 @@ Open Visual Studio and open the project folder (Once you have unzipped it), on l
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/RB7s62j/left.png" alt="left" border="0"></a>
 
+# Execution
+
 Now go to “**Terminal**” and click in “**New terminal**”:
 
 <a href="https://ibb.co/PZhjCvK"><img src="https://i.ibb.co/7JWCydP/terminalpython.png" alt="terminalpython" border="0"></a>
