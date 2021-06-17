@@ -1,10 +1,11 @@
 # Execution
 
-Now go to “**Terminal**” and click in “**New terminal**”:
+1. Go to **Terminal** and click in **New terminal**:
 
 <a href="https://ibb.co/PZhjCvK"><img src="https://i.ibb.co/7JWCydP/terminalpython.png" alt="terminalpython" border="0"></a>
 
-Now write **_pip install django-bootstrap-v5_**:
+2. Write:
+`pip install django-bootstrap-v5`
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/GPJY9YG/pip-bootstrap.png" alt="pip-bootstrap" border="0"></a>
 
