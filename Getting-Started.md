@@ -2,23 +2,25 @@
 * Visual Studio Code
 * Python (Programming Language) and PIP (Dependencies Manager)
 * Wampserver
+
 # Installation
-## Wampserver
-Before to install it, you need to get first Visual C++ library: https://support.microsoft.com/es-es/topic/descargas-m%C3%A1s-recientes-compatibles-de-visual-c-2647da03-1eea-4433-9aff-95f26a218cc0, it’s recommended to install both versions:
+## WampServer
+
+1. Get Visual C++ library: https://support.microsoft.com/es-es/topic/descargas-m%C3%A1s-recientes-compatibles-de-visual-c-2647da03-1eea-4433-9aff-95f26a218cc0, it’s recommended to install both versions (x84 and x64):
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/QvgM0KN/visual.png" alt="visual" border="0"></a>
 
-Now download wampserver, https://www.wampserver.com/en/, and install it:
+Now download WampServer: https://www.wampserver.com/en/, and install it:
 
 * Choose the language.
 * Accept the license.
-* Choose these components: PHP, MariaDB, MySQL
+* Choose these components: PHP, MariaDB, and MySQL
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/6bSd2Mc/val2.png" alt="val2" border="0"></a>
 
-* Choose folder destination (Should be Local Disk C:) and now install.
+* Choose folder destination (it should be Local Disk C) and them install.
 
-* **Optional**, Change the browser: 
+* Change the browser (**Optional**): 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/jJR9chf/val3.png" alt="val3" border="0"></a>
 
