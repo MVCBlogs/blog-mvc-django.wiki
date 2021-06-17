@@ -10,7 +10,7 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/QvgM0KN/visual.png" alt="visual" border="0"></a>
 
-Now download WampServer: https://www.wampserver.com/en/, and install it:
+2. Download WampServer: https://www.wampserver.com/en/, and install it:
 
 * Choose the language.
 * Accept the license.
@@ -27,14 +27,14 @@ Now download WampServer: https://www.wampserver.com/en/, and install it:
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/KGfHKkT/val4.png" alt="val4" border="0"></a>
 
 
-Now Start WampServer and wait for a few minutes until all services are running (green color means it):
+3. Start WampServer and wait for a few minutes until all services are running (green color means it):
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
 _If it does not work, **restart all services** or use another program:_
 Xampp -> https://www.apachefriends.org/es/download.html 
 
-Now we need to create a database, so we need to go to http://127.0.0.1/phpmyadmin/ and write in username **“root”** and we’ll get access:
+4. Create a database, so we need to go to http://127.0.0.1/phpmyadmin/ and write in username **“root”** and we’ll get access:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/cQWLxkH/Imagen6.png" alt="Imagen6" border="0"></a>
 
