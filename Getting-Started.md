@@ -52,15 +52,15 @@ Then, we click in “**New**” and write the name **blog_django** and create it
 
 ## Visual Studio Code
 
-2. Download and install Visual Studio Code (Select your current O.S): https://code.visualstudio.com/download.
+1. Download and install Visual Studio Code (Select your current O.S): https://code.visualstudio.com/download.
 
 ## GitHub
 
-1. Download the project from GitHub -> https://github.com/MVCBlogs/blog-mvc-django/ (Download it as a .zip):
+1. Download the project from GitHub: https://github.com/MVCBlogs/blog-mvc-django/ (download it as a .zip):
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/F7Vn1tV/Imagen3.png" alt="Imagen3" border="0"></a>
 
-Open Visual Studio and open the project folder (Once you have unzipped it), on left side should look like this:
+2. Open Visual Studio and open the project folder (once you have unzipped it), on left side should look like this:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/RB7s62j/left.png" alt="left" border="0"></a>
 
