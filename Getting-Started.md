@@ -18,9 +18,9 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/6bSd2Mc/val2.png" alt="val2" border="0"></a>
 
-* Choose folder destination (it should be Local Disk C) and them install.
+* Choose folder destination (it should be Local Disk C) and then install.
 
-* Change the browser (**Optional**): 
+* Change the browser (**Optional step**): 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/jJR9chf/val3.png" alt="val3" border="0"></a>
 
@@ -34,11 +34,11 @@
 _If it does not work, **restart all services** or use another program:_
 Xampp -> https://www.apachefriends.org/es/download.html 
 
-4. Create a database, so we need to go to http://127.0.0.1/phpmyadmin/ and write in username **“root”** and we’ll get access:
+4. Create a database, go to http://127.0.0.1/phpmyadmin/ and write in username **root** and we’ll get access:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/cQWLxkH/Imagen6.png" alt="Imagen6" border="0"></a>
 
-Then, we click in “**New**” and write the name **blog_django** and create it.
+5. Click on **New**, write the name **blog_django** and create it.
 
 <a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
 
