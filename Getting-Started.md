@@ -54,7 +54,7 @@ Then, we click in “**New**” and write the name **blog_django** and create it
 
 1. Download and install Visual Studio Code (Select your current O.S): https://code.visualstudio.com/download.
 
-## GitHub
+## Blog MVC Django
 
 1. Download the project from GitHub: https://github.com/MVCBlogs/blog-mvc-django/ (download it as a .zip):
 
