@@ -2,7 +2,7 @@
 
 * [[Getting Started]]
 * [[How it Works]]
-* [[How To Use]]
+* [[How to Use]]
 
 **Other**
 
