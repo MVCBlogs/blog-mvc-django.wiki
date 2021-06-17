@@ -1,4 +1,4 @@
-**Getting Started**
+**Blog Application**
 
 * [[Getting Started]]
 * [[How it Works]]
