@@ -22,3 +22,5 @@
 
 4. Enter the following URL from a web browser: `http://127.0.0.1:8000`
 <a href="https://ibb.co/QbcxjX2"><img src="https://i.ibb.co/cgvsXxG/pagina.png" alt="pagina" border="0"></a>
+
+# Functionalities
