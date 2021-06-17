@@ -44,9 +44,9 @@ Then, we click in “**New**” and write the name **blog_django** and create it
 
 ## Python 
 
-1. Download and install python (Dependencies Manager comes included) -> https://www.python.org/downloads/, check if it’s really installed by opening **System Symbol** and writing: _**python --version**_: 
+1. Download and install python (Dependencies Manager comes included) -> https://www.python.org/downloads/, check if it’s really installed by opening **System Symbol** and writing: 
 
-`tu linea de codigo`
+`python --version`
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/5v2VZbQ/python.png" alt="python" border="0"></a>
 
