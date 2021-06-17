@@ -9,3 +9,9 @@ A post contains an id, a title, a description, and some timestamps. A comment is
 Web application constructs from two parts: server-side and client-side. The client-side or front-end is the user interface on the website that users interact with; it is developed with HTML, CSS, and JavaScript. The server-side serves all the information to the client-side. MVC frameworks allow developers to develop both back-end and front-end code over a single application. Then, clients use web browsers to communicate with the server-side (through HTTP requests), which allow the user to navigate on the web pages. For database communication, Django ORM is used.
 
 <a href="https://ibb.co/FD8Fr2v"><img src="https://i.ibb.co/LZ93Fmw/Proyecto-Base-Arquitectura-Django.png" alt="Proyecto-Base-Arquitectura-Django" border="0"></a>
+
+## Blog MVC Django
+
+Project folder on Open Visual Studio:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/RB7s62j/left.png" alt="left" border="0"></a>
