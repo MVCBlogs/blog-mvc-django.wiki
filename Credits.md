@@ -1,1 +1,1 @@
-Ths application was developed by Ángel Ramos - Daniel Correa - Paola Vallejo.
+This application was developed by Ángel Ramos, Daniel Correa, and Paola Vallejo.
