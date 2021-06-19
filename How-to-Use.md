@@ -9,7 +9,7 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/GPJY9YG/pip-bootstrap.png" alt="pip-bootstrap" border="0"></a>
 
-3. Write `python manage.py migrate`
+3. Write: `python manage.py migrate`
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/PCMgnsD/migrate.png" alt="migrate" border="0"></a>
 
@@ -19,7 +19,9 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/z8yxV74/runserer-resultado.png" alt="runserer-resultado" border="0"></a>
 
-4. Enter the following URL from a web browser: `http://127.0.0.1:8000`
+4. Enter the following URL from a web browser:
+`http://127.0.0.1:8000`
+
 <a href="https://ibb.co/QbcxjX2"><img src="https://i.ibb.co/cgvsXxG/pagina.png" alt="pagina" border="0"></a>
 
 # Functionalities
