@@ -9,8 +9,7 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/GPJY9YG/pip-bootstrap.png" alt="pip-bootstrap" border="0"></a>
 
-3. Write:
-`python manage.py migrate`
+3. Write `python manage.py migrate`
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/PCMgnsD/migrate.png" alt="migrate" border="0"></a>
 
