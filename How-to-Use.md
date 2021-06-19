@@ -14,7 +14,7 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/PCMgnsD/migrate.png" alt="migrate" border="0"></a>
 
-3. Finally, write: `py manage.py runserver` to run the application and copy that URL on your browser:
+3. Finally, write: `py manage.py runserver`
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/wyM8bCM/runserver.png" alt="runserver" border="0"></a>
 
