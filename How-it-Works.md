@@ -14,4 +14,4 @@ Web application constructs from two parts: server-side and client-side. The clie
 
 Project folder on Open Visual Studio:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/2YHSh44/djangocarpetas.png" alt="djangocarpetas" border="0"></a
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/2YHSh44/djangocarpetas.png" alt="djangocarpetas" border="0"></a>
