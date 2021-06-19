@@ -6,7 +6,7 @@
 # Installation
 ## WampServer
 
-1. Get Visual C++ library: https://support.microsoft.com/es-es/topic/descargas-m%C3%A1s-recientes-compatibles-de-visual-c-2647da03-1eea-4433-9aff-95f26a218cc0, it’s recommended to install both versions (x84 and x64):
+1. Get Visual C++ library: https://support.microsoft.com/es-es/topic/descargas-m%C3%A1s-recientes-compatibles-de-visual-c-2647da03-1eea-4433-9aff-95f26a218cc0, it’s recommended to install both versions (x86 and x64):
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/QvgM0KN/visual.png" alt="visual" border="0"></a>
 
