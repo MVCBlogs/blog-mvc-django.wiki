@@ -4,22 +4,32 @@
 
 <a href="https://ibb.co/PZhjCvK"><img src="https://i.ibb.co/7JWCydP/terminalpython.png" alt="terminalpython" border="0"></a>
 
-2. Write:
-`pip install django-bootstrap-v5`
+2. Write:  `py -m venv blog-mvc-django`
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/GPJY9YG/pip-bootstrap.png" alt="pip-bootstrap" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/D7rHSwt/nuevodjango1.png" alt="nuevodjango1" border="0"></a>
 
-3. Write: `python manage.py migrate`
+**Before to Continue, search for Windows Powershell and run it as administrator**.
+Write: `Set-ExecutionPolicy Unrestricted`, then type "A" to Accept. This will allow to run scripts:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/PCMgnsD/migrate.png" alt="migrate" border="0"></a>
+<a href="https://ibb.co/1fWPMdp"><img src="https://i.ibb.co/DD2vY86/EJECUTAR-SCRIPTSFJANGO.png" alt="EJECUTAR-SCRIPTSFJANGO" border="0"></a>
 
-3. Finally, write: `py manage.py runserver`
+3. Go back to VSCode terminal and write `cd blog-mvc-django`, `cd scripts`, `.\activate`:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/wyM8bCM/runserver.png" alt="runserver" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/8sh3RGR/nuevodjango2.png" alt="nuevodjango2" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/z8yxV74/runserer-resultado.png" alt="runserer-resultado" border="0"></a>
+4. Go back by writing `cd ..` twice, then type `pip install -r requirements.txt`:
 
-4. Enter the following URL from a web browser:
+<a href="https://ibb.co/j4cGzCJ"><img src="https://i.ibb.co/s30QCTW/nuevodjango3.png" alt="nuevodjango3" border="0"></a>
+
+5. Write: `python manage.py migrate`
+
+<a href="https://ibb.co/567wpyd"><img src="https://i.ibb.co/nbWtdvT/nuevodjango4.png" alt="nuevodjango4" border="0"></a>
+
+6. Finally, write: `py manage.py runserver`
+
+<a href="https://ibb.co/vYs9TNy"><img src="https://i.ibb.co/hfX04GQ/nuevodjango5.png" alt="nuevodjango5" border="0"></a>
+
+7. Enter the following URL from a web browser:
 `http://127.0.0.1:8000`
 
 <a href="https://ibb.co/QbcxjX2"><img src="https://i.ibb.co/cgvsXxG/pagina.png" alt="pagina" border="0"></a>
