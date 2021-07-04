@@ -3,10 +3,12 @@
 * Python (Programming Language) and PIP (Dependencies Manager)
 * Wampserver
 
-## Wampserver
+# Installation
+## WampServer
+
 1. Get Visual C++ library: https://support.microsoft.com/es-es/topic/descargas-m%C3%A1s-recientes-compatibles-de-visual-c-2647da03-1eea-4433-9aff-95f26a218cc0, it’s recommended to install both versions (x86 and x64):
 
-<a href="https://ibb.co/RydxFy2"><img src="https://i.ibb.co/FVCSrV6/Wamplibraries.png" alt="Wamplibraries" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/QvgM0KN/visual.png" alt="visual" border="0"></a>
 
 2. Download WampServer: https://www.wampserver.com/en/, and install it:
 
@@ -22,7 +24,7 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/jJR9chf/val3.png" alt="val3" border="0"></a>
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/26QnW6Y/googlecapture.png" alt="googlecapture" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/KGfHKkT/val4.png" alt="val4" border="0"></a>
 
 
 3. Start WampServer and wait for a few minutes until all services are running (green color means it):
@@ -39,3 +41,25 @@ Xampp -> https://www.apachefriends.org/es/download.html
 5. Click on **New**, write the name **blog_django** and create it.
 
 <a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
+
+## Python 
+
+1. Download and install python (Dependencies Manager comes included) -> https://www.python.org/downloads/, check if it’s really installed by opening **System Symbol** and writing:  `python --version`
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/5v2VZbQ/python.png" alt="python" border="0"></a>
+
+## Visual Studio Code
+
+1. Download and install Visual Studio Code (Select your current O.S): https://code.visualstudio.com/download.
+
+## Blog MVC Django
+
+1. Download the project from GitHub: https://github.com/MVCBlogs/blog-mvc-django/ (download it as a .zip):
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/F7Vn1tV/Imagen3.png" alt="Imagen3" border="0"></a>
+
+2. Open Visual Studio and open the project folder (once you have unzipped it), on left side should look like this:
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/RB7s62j/left.png" alt="left" border="0"></a>
+
+
