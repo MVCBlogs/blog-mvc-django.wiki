@@ -36,7 +36,7 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/cQWLxkH/Imagen6.png" alt="Imagen6" border="0"></a>
 
-5. Click on **New**, write the name **blog_laravel** and create it.
+5. Click on **New**, write the name **blog_django** and create it.
 
 <a href="https://ibb.co/mC78NXv"><img src="https://i.ibb.co/KjHwKLN/Imagen7.png" alt="Imagen7" border="0"></a>
 
