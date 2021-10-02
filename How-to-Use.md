@@ -13,11 +13,11 @@ Write: `Set-ExecutionPolicy Unrestricted`, then type "A" to Accept. It will allo
 
 <a href="https://ibb.co/1fWPMdp"><img src="https://i.ibb.co/DD2vY86/EJECUTAR-SCRIPTSFJANGO.png" alt="EJECUTAR-SCRIPTSFJANGO" border="0"></a>
 
-3. Go back to VSCode terminal and write `cd blog-mvc-django`, `cd scripts`, `.\activate`:
+3. Go back to VSCode terminal, go to the blog-mvc-django by writing `cd blog-mvc-django`, `cd scripts`, `.\activate`:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/8sh3RGR/nuevodjango2.png" alt="nuevodjango2" border="0"></a>
 
-4. Go back by writing `cd ..` twice, then type `pip install -r requirements.txt`:
+4. Go back to the root folder by writing `cd ..` twice, then type `pip install -r requirements.txt`:
 
 <a href="https://ibb.co/j4cGzCJ"><img src="https://i.ibb.co/s30QCTW/nuevodjango3.png" alt="nuevodjango3" border="0"></a>
 
