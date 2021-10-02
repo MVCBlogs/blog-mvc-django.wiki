@@ -8,8 +8,8 @@
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/D7rHSwt/nuevodjango1.png" alt="nuevodjango1" border="0"></a>
 
-**Before to Continue, search for Windows Powershell and run it as administrator**.
-Write: `Set-ExecutionPolicy Unrestricted`, then type "A" to Accept. This will allow to run scripts:
+**Before continuing, search for Windows Powershell and run it as administrator**.
+Write: `Set-ExecutionPolicy Unrestricted`, then type "A" to Accept. It will allow running scripts:
 
 <a href="https://ibb.co/1fWPMdp"><img src="https://i.ibb.co/DD2vY86/EJECUTAR-SCRIPTSFJANGO.png" alt="EJECUTAR-SCRIPTSFJANGO" border="0"></a>
 
