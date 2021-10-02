@@ -30,7 +30,7 @@
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/g4h7vHM/Imagen5.png" alt="Imagen5" border="0"></a>
 
 _If it does not work, **restart all services** or use another program:_
-Xampp -> https://www.apachefriends.org/es/download.html 
+Xampp -> https://www.apachefriends.org/es/download.html. 
 
 4. Create a database, go to http://127.0.0.1/phpmyadmin/, and write in username **root** to get access:
 
@@ -42,7 +42,7 @@ Xampp -> https://www.apachefriends.org/es/download.html
 
 ## Python 
 
-1. Download and install python (Dependencies Manager comes included) -> https://www.python.org/downloads/, check if it’s really installed by opening **System Symbol** and writing:  `python --version`
+1. Download and install python (Dependencies Manager comes included) -> https://www.python.org/downloads/, check if it is installed by opening **System Symbol** and writing:  `python --version`
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/5v2VZbQ/python.png" alt="python" border="0"></a>
 
