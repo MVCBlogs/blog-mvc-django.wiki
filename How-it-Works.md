@@ -1,7 +1,6 @@
 ## Class Diagram
 
-A post contains an id, a title, a description, and some timestamps. A comment is related to a post and contains an id, a message, and some timestamps. In sections 5 and 6, we will show how to use the four WAFs to develop the blog application.
-
+A post contains an id, a title, a description, and some timestamps. A comment is related to a post and includes an id, a message, and some timestamps. 
 
 ## Django Architecture
 
