@@ -12,7 +12,7 @@
 
 * Choose the language.
 * Accept the license.
-* Choose these components: PHP, MariaDB, and MySQL
+* Choose these components: PHP, MariaDB, and MySQL.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/6bSd2Mc/val2.png" alt="val2" border="0"></a>
 
