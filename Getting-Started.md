@@ -32,7 +32,7 @@
 _If it does not work, **restart all services** or use another program:_
 Xampp -> https://www.apachefriends.org/es/download.html 
 
-4. Create a database, go to http://127.0.0.1/phpmyadmin/ and write in username **root** and we’ll get access:
+4. Create a database, go to http://127.0.0.1/phpmyadmin/ and write in username **root** to get access:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/cQWLxkH/Imagen6.png" alt="Imagen6" border="0"></a>
 
