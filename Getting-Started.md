@@ -52,11 +52,11 @@ Xampp -> https://www.apachefriends.org/es/download.html.
 
 ## Blog MVC Django
 
-1. Download the project from GitHub: https://github.com/MVCBlogs/blog-mvc-django/ (download it as a .zip):
+1. Download the project from GitHub: https://github.com/MVCBlogs/blog-mvc-django/ (download it as a .zip) and unzip it in a folder:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/F7Vn1tV/Imagen3.png" alt="Imagen3" border="0"></a>
 
-2. Open Visual Studio and open the project folder (once you have unzipped it), on left side should look like this:
+2. Open Visual Studio and open the project folder (once you have unzipped it); on the left side should look like this:
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/RB7s62j/left.png" alt="left" border="0"></a>
 
