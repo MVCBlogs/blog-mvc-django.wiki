@@ -60,6 +60,16 @@ Write: `Set-ExecutionPolicy Unrestricted`, then type "A" to Accept. It will allo
 
 _Erase the comment by clicking on **"trash"** icon._
 
+_**Note: We're just adding a comment inside of the current post. All of this will be saved in Database**_
+
+_Post:_
+
+<a href="https://ibb.co/m0WvQdB"><img src="https://i.ibb.co/1MWsHBn/post.png" alt="post" border="0"></a>
+
+_Comment:_
+
+<a href="https://ibb.co/x2vnzDt"><img src="https://i.ibb.co/7Sc3rXd/comment.png" alt="comment" border="0"></a>
+
 ## About
 
 1. Click on About and see the Blog's Information
