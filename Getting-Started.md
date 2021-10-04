@@ -58,6 +58,6 @@ Xampp -> https://www.apachefriends.org/es/download.html.
 
 2. Open Visual Studio and open the project folder (once you have unzipped it); on the left side should look like this:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/RB7s62j/left.png" alt="left" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/Yf1QFvW/nuevo.png" alt="nuevo" border="0"></a>
 
 
