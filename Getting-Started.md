@@ -54,7 +54,7 @@ Xampp -> https://www.apachefriends.org/es/download.html.
 
 1. Download the project from GitHub: https://github.com/MVCBlogs/blog-mvc-django/ (download it as a .zip) and unzip it in a folder:
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/F7Vn1tV/Imagen3.png" alt="Imagen3" border="0"></a>
+<a href="https://ibb.co/TgMvxW8"><img src="https://i.ibb.co/d54Wwm2/nuevo2.png" alt="nuevo2" border="0"></a>
 
 2. Open Visual Studio and open the project folder (once you have unzipped it); on the left side should look like this:
 
